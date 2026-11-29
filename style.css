@@ -145,6 +145,9 @@ figure { margin: 0; }
 }
 figure.wide { margin: 16px 0 14px; }
 figure.wide.mid img { max-width: 680px; margin: 0 auto; }
+/* Direction 1 pair: column widths in proportion to the image aspect ratios (TTCE Fig. 1 2800x2876, model 2557x1670), so both images have the same height */
+.figrow.eqh { grid-template-columns: minmax(0, 0.974fr) minmax(0, 1.531fr); }
+@media (max-width: 820px) { .figrow.eqh { grid-template-columns: 1fr; } }
 figcaption { font-size: 0.92rem; color: var(--muted); margin-top: 6px; line-height: 1.5; }
 
 /* relevant publications under each research pillar */
